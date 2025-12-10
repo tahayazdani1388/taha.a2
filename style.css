@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    width: 100%;
+}
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #f7f7f7;
+}
+main{
+    width: 80%;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    /* background-color: antiquewhite; */
+    margin-top:11px;
+    padding: 11px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    padding: 13px; 
+    background-color: #f7f7f7;
+    border-bottom: 1px solid #747474;
+}
+.center ul{
+    display: flex;
+    list-style: none;
+}
+.center ul li a{
+    padding: 17px;
+    text-decoration: none;
+    font-style: oblique;
+}
+input[type="search"]
+{
+    border: none;
+    border-radius:5px ;
+    padding: 5px;
+}
+.conteiner{
+    display: flex;
+    width: 100%;
+    /* background-color: aqua; */
+    flex-direction: column;
+    align-items: center;
+}
+.row{
+    width: 100%;
+    height: 33%;
+    /* background-color: pink; */
+    display: flex;
+    gap: 5px;
+}
+.row .card{
+    width: 25%;
+    background-color: bisque;
+}
+.card-1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent !important;
+    border: 1px solid #ccc;
+}
+.top{
+    width: 100%;
+    background-color: black;
+    color: #2a2828;
+    padding: 7px;
+    text-align: center; 
+    background-color: transparent;
+}
+.content{
+    width: 100%;
+    height: 65%;
+    padding: 10px;
+    /* background-color: rgb(94, 94, 94); */
+    color: #f7f7f7;
+    margin-bottom: 25px;
+    
+}
+.footer{
+    width: 100%;
+    background-color: black;
+    color: #524c4c;
+    text-align: center;
+    padding: 5px;
+    font-size: 11px;
+    background-color: transparent;
+    border-top:1px solid #ccc ;
+}
+.row-2{
+    margin-top: 11px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    /* background-color: aqua; */
+    background-color: #efefef; 
+    padding: 17px;
+    box-shadow: -2px 3px 11px -1px rgba(0,0,0,0.64);
+-webkit-box-shadow: -2px 3px 11px -1px rgba(0,0,0,0.64);
+-moz-box-shadow: -2px 3px 11px -1px rgba(0,0,0,0.64);
+}
+.box{
+    width: 80%;
+    /* background-color: red; */
+} 
